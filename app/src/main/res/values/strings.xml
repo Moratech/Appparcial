@@ -1,0 +1,7 @@
+<resources>
+    <string name="titulo_registros">Registros</string>
+    <string name="bienvenida">Bienvenida</string>
+    <string name="hint_texto">Escribe algo...</string>
+    <string name="boton_guardar">Guardar</string>
+    <string name="app_name">AppParcial</string>
+</resources>
